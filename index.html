@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alerta de Cheias - Nível Vermelho</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #8b0000, #ff4500);
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .alert-container {
+            width: 100%;
+            max-width: 800px;
+            background: rgba(0, 0, 0, 0.8);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            border: 3px solid #ff0000;
+            animation: pulse 2s infinite;
+        }
+        
+        .alert-header {
+            background: linear-gradient(to right, #8b0000, #ff0000);
+            padding: 25px;
+            text-align: center;
+            border-bottom: 3px solid #ff8c00;
+        }
+        
+        .alert-title {
+            font-size: 2.2rem;
+            font-weight: 800;
+            margin-bottom: 10px;
+            text-shadow: 0 0 10px rgba(255, 0, 0, 0.7);
+        }
+        
+        .alert-date {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        .alert-content {
+            padding: 30px;
+        }
+        
+        .alert-message {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin-bottom: 25px;
+            background: rgba(255, 0, 0, 0.1);
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 5px solid #ff8c00;
+        }
+        
+        .alert-icon {
+            font-size: 1.5rem;
+            margin-right: 10px;
+            color: #ff8c00;
+        }
+        
+        .measures-list {
+            list-style: none;
+            margin: 25px 0;
+        }
+        
+        .measures-list li {
+            padding: 15px;
+            background: rgba(255, 0, 0, 0.1);
+            margin-bottom: 15px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            border-left: 4px solid #ff4500;
+        }
+        
+        .emergency-contact {
+            background: rgba(255, 0, 0, 0.2);
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            margin-top: 30px;
+            border: 2px solid #ff8c00;
+        }
+        
+        .emergency-title {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            color: #ff8c00;
+        }
+        
+        .emergency-number {
+            font-size: 2rem;
+            font-weight: 800;
+            color: #fff;
+            text-shadow: 0 0 10px rgba(255, 0, 0, 0.7);
+            margin: 15px 0;
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.5);
+            font-size: 0.9rem;
+            color: #ccc;
+        }
+        
+        @keyframes pulse {
+            0% { border-color: #ff0000; box-shadow: 0 0 20px rgba(255, 0, 0, 0.5); }
+            50% { border-color: #ff8c00; box-shadow: 0 0 30px rgba(255, 140, 0, 0.7); }
+            100% { border-color: #ff0000; box-shadow: 0 0 20px rgba(255, 0, 0, 0.5); }
+        }
+        
+        .warning-icon {
+            text-align: center;
+            font-size: 4rem;
+            color: #ff8c00;
+            margin: 20px 0;
+            animation: blink 1s infinite;
+        }
+        
+        @keyframes blink {
+            0% { opacity: 1; }
+            50% { opacity: 0.7; }
+            100% { opacity: 1; }
+        }
+        
+        @media (max-width: 768px) {
+            .alert-title {
+                font-size: 1.8rem;
+            }
+            
+            .alert-content {
+                padding: 20px;
+            }
+            
+            .emergency-number {
+                font-size: 1.6rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="alert-container">
+        <div class="alert-header">
+            <h1 class="alert-title">ALERTA DE CHEIAS – NÍVEL VERMELHO</h1>
+            <div class="alert-date">Data: 13/09/2025 – 12h30</div>
+        </div>
+        
+        <div class="alert-content">
+            <div class="warning-icon">
+                <i class="fas fa-exclamation-triangle"></i>
+            </div>
+            
+            <div class="alert-message">
+                O Instituto Nacional de Meteorologia e Proteção Civil informa:
+                ⚠️ Devido às fortes chuvas das últimas 12 horas, o Rio Zambeze atingiu níveis críticos e há risco elevado de inundações nas zonas ribeirinhas de Xai-Xai, Chókwè e áreas vizinhas.
+            </div>
+            
+            <h2><i class="fas fa-exclamation-circle alert-icon"></i> Medidas urgentes para a população:</h2>
+            <ul class="measures-list">
+                <li><i class="fas fa-running alert-icon"></i> Evacue imediatamente para os pontos de abrigo seguros indicados pelas autoridades locais.</li>
+                <li><i class="fas fa-road alert-icon"></i> Evite atravessar rios, pontes baixas e estradas alagadas.</li>
+                <li><i class="fas fa-child alert-icon"></i> Mantenha crianças e idosos em segurança.</li>
+                <li><i class="fas fa-briefcase alert-icon"></i> Leve apenas documentos, alimentos essenciais e roupas.</li>
+                <li><i class="fas fa-radio alert-icon"></i> Esteja atento a novos comunicados pelas rádios comunitárias e SMS.</li>
+            </ul>
+            
+            <div class="emergency-contact">
+                <div class="emergency-title">📞 Em caso de emergência:</div>
+                <div class="emergency-number">115</div>
+                <div>Proteção Civil</div>
+                <div>ou dirija-se ao posto de comando mais próximo.</div>
+            </div>
+            
+            <div style="text-align: center; margin-top: 30px; font-weight: 700; font-size: 1.2rem; color: #ff8c00;">
+                Sua segurança depende da sua ação imediata.
+            </div>
+        </div>
+        
+        <div class="footer">
+            Sistema de Alerta de Cheias - Instituto Nacional de Meteorologia e Proteção Civil
+        </div>
+    </div>
+</body>
+</html>
